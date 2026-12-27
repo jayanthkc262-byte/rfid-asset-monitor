@@ -1,0 +1,37 @@
+// User-supplied fragment; intentionally not a standalone compileable sketch.
+// Original symbols/spelling retained as reference only.
+t=dht.readTemperature(); p=dht.readHumidity();
+
+Serial.print("Temperature: "); Serial.print(t); Serial.print("\xC2\xB0"); Serial.print("C"); Serial.print("\t\t"); Serial.print("Humidity: "); Serial.print(p); Serial.printIn("%");
+
+Icd.clear();
+
+Icd.setCursor(0,0);
+
+Icd.print("HUMIDITY:");
+
+Icd.setCursor(10,0);
+
+Icd.print(p);
+
+Icd.setCursor(0,1);
+
+Icd.print("Temp:");
+
+Icd.setCursor(6,1);
+
+Icd.print(t);
+
+client.print("Temperature:");
+
+client.print(t);
+
+client.print("C");
+
+client.print("Humidity:");
+
+client.print(p);
+
+client.print("%");
+
+delay(1500);
