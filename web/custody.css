@@ -1,0 +1,481 @@
+.inventorySummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 18px;
+  align-items: center;
+}
+.siteChoice {
+  display: flex;
+  gap: 10px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.siteChoice label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.77rem;
+  color: var(--sub);
+  font-weight: 600;
+}
+.siteChoice select {
+  height: 38px;
+  min-width: 240px;
+  font-weight: 550;
+  color: var(--ink);
+}
+.siteChoice .small {
+  height: 38px;
+}
+.loanTotals {
+  flex: 1;
+  min-width: min(100%, 460px);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+.loanTotals button {
+  border: 0;
+  display: grid;
+  gap: 4px;
+  justify-items: start;
+  justify-content: start;
+  background: transparent;
+  white-space: normal;
+  font-size: 0.78rem;
+  text-align: left;
+  padding: 10px 12px;
+  height: 100%;
+  color: var(--sub);
+}
+.loanTotals b {
+  font-size: 1.36rem;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  font-weight: 620;
+}
+.loanTotals button[aria-pressed="true"],
+.loanTotals button:hover {
+  background: var(--soft);
+  color: var(--blue);
+}
+.loanTotals button[aria-pressed="true"] b {
+  color: var(--blue);
+}
+.custodyRow {
+  display: grid;
+  grid-template-columns:
+    minmax(170px, 1.6fr) minmax(78px, 0.69fr) minmax(116px, 0.9fr)
+    minmax(105px, 0.9fr) minmax(98px, 0.8fr) minmax(238px, 1.35fr);
+  align-items: center;
+  padding: 13px 20px;
+  gap: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.86rem;
+}
+.custodyRow > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.custodyRow .text {
+  text-align: left;
+  justify-content: flex-start;
+  white-space: normal;
+  font-size: 0.88rem;
+  font-weight: 620;
+  height: auto;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  padding: 0;
+}
+.custodyHead {
+  background: var(--soft);
+  color: var(--sub);
+  font-size: 0.77rem;
+  font-weight: 600;
+}
+.custodyHead span:last-child {
+  text-align: right;
+}
+.assetIdentity,
+.handoverAsset {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.assetIdentity div,
+.handoverAsset div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.assetIdentity .mini,
+.handoverAsset .mini {
+  margin: 0;
+  flex-shrink: 0;
+}
+.custodyRow small {
+  font-size: 0.74rem;
+  margin-top: 4px;
+}
+.handoverAsset,
+.configSite {
+  padding: 13px;
+  border-radius: 9px;
+  background: var(--soft);
+}
+.configSite {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.loanActions,
+.configActions,
+.floorAssign,
+.setupLine,
+.rosterLine {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: space-between;
+}
+.loanActions {
+  justify-content: end;
+  flex-wrap: wrap;
+}
+.loanActions button.small,
+.setupLine button.small {
+  padding: 0 9px;
+  font-size: 0.77rem;
+  height: 34px;
+}
+.floorAssign,
+.setupLine {
+  grid-column: 1/-1;
+  flex-wrap: wrap;
+}
+.setupLine button {
+  flex: 1;
+}
+.task .floorAssign button.link {
+  font-size: 0.77rem;
+  padding: 0;
+  height: 27px;
+}
+.task .floorAssign button.link:first-child {
+  margin-right: auto;
+}
+.setupLine button svg {
+  width: 15px;
+}
+.lateDate {
+  color: #c14a20;
+  font-weight: 600;
+}
+.configFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.configFields input[readonly] {
+  color: var(--sub);
+  background: var(--soft);
+}
+.configFields input,
+.configFields label,
+.configFields select,
+#issue label,
+#recipient {
+  min-width: 0;
+  max-width: 100%;
+}
+dialog:has(#configure) {
+  max-width: min(610px, 94vw);
+}
+#issue,
+#configure {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+#issue [role="alert"],
+#configure [role="alert"] {
+  background: #fff0ce;
+  border-left: 3px solid #cf8a1c;
+  color: #703e08;
+  font-size: 0.85rem;
+  padding: 12px;
+  line-height: 1.5;
+  margin: 0;
+}
+.employeeList section {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.rosterLine {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+.rosterLine span {
+  color: var(--blue);
+  font-size: 0.78rem;
+}
+.workerPin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: #153656;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px #07132255;
+  z-index: 3;
+  padding: 0;
+}
+.workerPin:hover,
+.workerPin:focus-visible {
+  background: #ffda47;
+  color: #102136;
+  z-index: 4;
+}
+#floor:has(.workerPin) .place,
+#floor:has(.workerPin) .beacon,
+#floor:has(.workerPin) .pathLine,
+#floor:has(.workerPin) .pathGlow {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .custodyRow {
+    grid-template-columns: minmax(160px, 1fr) 100px 128px 106px 100px;
+    gap: 10px;
+  }
+  .custodyRow .loanActions {
+    grid-column: 1/-1;
+    justify-content: start;
+  }
+  .custodyHead span:last-child {
+    display: none;
+  }
+}
+@media (max-width: 770px) {
+  .inventorySummary {
+    padding: 13px;
+    gap: 12px;
+  }
+  .siteChoice {
+    width: 100%;
+    flex-wrap: nowrap;
+  }
+  .siteChoice label {
+    flex: 1;
+    min-width: 0;
+  }
+  .siteChoice select {
+    min-width: 0;
+    max-width: 100%;
+    font-size: 0.84rem;
+  }
+  .siteChoice .small {
+    font-size: 0.77rem;
+    padding-inline: 8px;
+  }
+  .siteChoice button svg {
+    display: none;
+  }
+  .loanTotals {
+    gap: 1px;
+  }
+  .loanTotals button {
+    padding: 7px 4px;
+    font-size: 0.68rem;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: start;
+    justify-content: start;
+  }
+  .loanTotals b {
+    font-size: 1.08rem;
+  }
+  .custodyRow {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 7px;
+    padding: 14px 13px;
+    font-size: 0.79rem;
+  }
+  .custodyRow .assetIdentity {
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .custodyRow > div:nth-child(5) {
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: end;
+  }
+  .custodyRow > div:nth-child(2) {
+    grid-column: 1/-1;
+    color: var(--sub);
+  }
+  .custodyRow > div:nth-child(4) {
+    text-align: right;
+  }
+  .custodyRow > div:nth-child(3) small {
+    display: inline;
+    margin-left: 6px;
+  }
+  .custodyHead {
+    display: none;
+  }
+  .loanActions {
+    margin-top: 4px;
+  }
+  .loanActions button.small {
+    flex: 1;
+    height: 37px;
+  }
+}
+@media (max-width: 520px) {
+  .configFields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .configActions button {
+    padding: 0 11px;
+    font-size: 0.84rem;
+  }
+  .inventorySummary .siteChoice select {
+    padding-left: 7px;
+  }
+}
+.workStrip,
+.deskLine,
+.workBtns,
+.countTiles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.workStrip,
+.deskLine {
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+.workStrip {
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+  flex-wrap: wrap;
+}
+.workBtns {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.workStrip small,
+.deskLine small,
+.countTiles small {
+  display: block;
+  color: var(--sub);
+  line-height: 1.45;
+  margin-top: 3px;
+  font-size: 0.81rem;
+}
+.deskLine {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.deskLine > div {
+  min-width: 0;
+}
+.deskLine button,
+.deskLine .badge {
+  flex-shrink: 0;
+}
+.countTiles > div {
+  flex: 1;
+  background: var(--soft);
+  border-radius: 9px;
+  padding: 12px;
+}
+.countTiles small {
+  margin: 0 0 5px;
+}
+.countTiles b {
+  font-size: 1.2rem;
+}
+.countRows {
+  max-height: min(28vh, 250px);
+  overflow: auto;
+  padding-inline: 3px;
+}
+#reads {
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+  padding: 12px;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  width: 100%;
+  line-height: 1.5;
+}
+#countForm,
+#recordCheck,
+#selectCheck {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+#selectCheck {
+  margin: 22px 0;
+}
+#countForm label,
+#selectCheck label,
+#recordCheck label {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+#countForm select,
+#selectCheck select,
+#recordCheck select {
+  min-width: 0;
+  max-width: 100%;
+}
+#countForm small,
+#recordCheck small {
+  line-height: 1.5;
+  color: var(--sub);
+}
+@media (max-width: 550px) {
+  .workStrip .workBtns {
+    width: 100%;
+  }
+  .workStrip .small {
+    flex: 1;
+    padding: 0 6px;
+    font-size: 0.82rem;
+  }
+  .workBtns svg {
+    display: none;
+  }
+  .countTiles {
+    gap: 5px;
+  }
+  .countTiles > div {
+    padding: 8px;
+  }
+}
+#zeroLabel:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#zeroLabel[hidden] {
+  display: none;
+}
+#zeroCount {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--blue);
+}

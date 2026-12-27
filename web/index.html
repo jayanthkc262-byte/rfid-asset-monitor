@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#101d2e" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="RFID Monitor" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/rfid-180.png" />
+    <link rel="icon" sizes="192x192" type="image/png" href="/rfid-192.png" />
+    <title>RFID Asset Monitor</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="warehouse.css" />
+    <link rel="stylesheet" href="network.css" />
+    <link rel="stylesheet" href="mobile.css" />
+    <link rel="stylesheet" href="custody.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <div id="veil" hidden></div>
+
+    <main id="main">
+      <header id="top"></header>
+      <section id="content"><p>Loading reader console…</p></section>
+    </main>
+    <div id="mobileBar" role="navigation" aria-label="Mobile shortcuts"></div>
+    <div id="offlineNote" role="status" hidden>Offline · Demo only</div>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

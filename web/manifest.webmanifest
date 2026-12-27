@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "RFID Asset Monitor",
+  "short_name": "RFID Monitor",
+  "description": "View authorized cameras, find equipment and explore ten simulated warehouses.",
+  "lang": "en",
+  "start_url": "/#network",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101d2e",
+  "theme_color": "#101d2e",
+  "categories": ["business","productivity"],
+  "icons": [
+    {"src": "/rfid-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any"},
+    {"src": "/rfid-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any"},
+    {"src": "/maskable-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Open warehouse floor","short_name":"Floor","url":"/#warehouse"},
+    {"name":"Camera monitor","short_name":"Cameras","url":"/#cameras"},
+    {"name":"Asset inventory","short_name":"Assets","url":"/#inventory"}
+  ]
+}
