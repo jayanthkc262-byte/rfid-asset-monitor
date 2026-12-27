@@ -1,0 +1,8 @@
+CREATE TABLE workspace (
+ user_id TEXT PRIMARY KEY,
+ revision INTEGER NOT NULL DEFAULT 0,
+ backup TEXT,
+ updated INTEGER,
+ enabled INTEGER NOT NULL DEFAULT 0,
+ last_mail INTEGER NOT NULL DEFAULT 0
+);
