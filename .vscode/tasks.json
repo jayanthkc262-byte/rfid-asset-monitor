@@ -1,0 +1,8 @@
+{
+ "version":"2.0.0",
+ "tasks":[
+ {"label":"RFID demo","type":"process","command":"python","args":["-m","http.server","8080","--bind","127.0.0.1","--directory","web"],"problemMatcher":[]},
+ {"label":"Dashboard tests","type":"shell","command":"npm test","group":"test","problemMatcher":[]},
+ {"label":"Gateway tests","type":"process","command":"python","args":["-m","pytest","-q","tests/test_gateway.py"],"group":"test","problemMatcher":[]}
+ ]
+}
