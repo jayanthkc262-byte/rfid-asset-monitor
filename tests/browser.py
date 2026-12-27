@@ -23,6 +23,11 @@ def exercise(browser, url, width):
         else:
             click(name)
 
+    def expect_floor(city):
+        # The warehouse hides the "3D demo" badge at 660 CSS pixels and below.
+        title = city if width <= 660 else f"{city} 3D demo"
+        expect(page.get_by_role("heading", level=2, name=title, exact=True)).to_be_visible()
+
     def route(name):
         page.goto(url + "#" + name)
         page.wait_for_function("name=>location.hash==='#'+name", arg=name)
@@ -47,7 +52,7 @@ def exercise(browser, url, width):
     expect(page.get_by_role("cell", name="Chennai")).to_be_visible()
     click("Review")
     click("Locate in 3D")
-    expect(page.get_by_role("heading", name="Chennai 3D demo")).to_be_visible()
+    expect_floor("Chennai")
     click("Zone occupancy")
     click("Night lighting")
     select_site("Pune Cold storage",2)
@@ -57,7 +62,7 @@ def exercise(browser, url, width):
     click("Rotate 45 degrees")
     click("Reset camera")
     select_site("Kochi Container yard",5)
-    expect(page.get_by_role("heading", name="Kochi 3D demo")).to_be_visible()
+    expect_floor("Kochi")
     select_site("Pune Cold storage",2)
     expect(page.get_by_role("button", name="Chilled bay, 10 assets")).to_be_visible()
     select_site("Bengaluru Electronics hub",0)
